@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4a017"/>
+      <stop offset="100%" style="stop-color:#e6b335"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#2d5016"/>
+      <stop offset="50%" style="stop-color:#4a7c2e"/>
+      <stop offset="100%" style="stop-color:#5fa83f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="250" fill="url(#leafGrad)" stroke="#1a3008" stroke-width="4"/>
+
+  <!-- Inner gold ring -->
+  <circle cx="256" cy="256" r="220" fill="none" stroke="url(#badgeGrad)" stroke-width="6"/>
+
+  <!-- Wheat stalks (left and right) -->
+  <g fill="#d4a017">
+    <!-- Left wheat stalk -->
+    <g transform="translate(140, 140)">
+      <rect x="0" y="0" width="4" height="170" rx="2" fill="#e6b335"/>
+      <!-- Wheat grains -->
+      <ellipse cx="-12" cy="10" rx="8" ry="16" transform="rotate(-30 -12 10)"/>
+      <ellipse cx="12" cy="10" rx="8" ry="16" transform="rotate(30 12 10)"/>
+      <ellipse cx="-12" cy="35" rx="8" ry="16" transform="rotate(-30 -12 35)"/>
+      <ellipse cx="12" cy="35" rx="8" ry="16" transform="rotate(30 12 35)"/>
+      <ellipse cx="-12" cy="60" rx="8" ry="16" transform="rotate(-30 -12 60)"/>
+      <ellipse cx="12" cy="60" rx="8" ry="16" transform="rotate(30 12 60)"/>
+      <ellipse cx="-12" cy="85" rx="8" ry="16" transform="rotate(-30 -12 85)"/>
+      <ellipse cx="12" cy="85" rx="8" ry="16" transform="rotate(30 12 85)"/>
+    </g>
+    <!-- Right wheat stalk -->
+    <g transform="translate(368, 140)">
+      <rect x="-2" y="0" width="4" height="170" rx="2" fill="#e6b335"/>
+      <ellipse cx="-12" cy="10" rx="8" ry="16" transform="rotate(-30 -12 10)"/>
+      <ellipse cx="12" cy="10" rx="8" ry="16" transform="rotate(30 12 10)"/>
+      <ellipse cx="-12" cy="35" rx="8" ry="16" transform="rotate(-30 -12 35)"/>
+      <ellipse cx="12" cy="35" rx="8" ry="16" transform="rotate(30 12 35)"/>
+      <ellipse cx="-12" cy="60" rx="8" ry="16" transform="rotate(-30 -12 60)"/>
+      <ellipse cx="12" cy="60" rx="8" ry="16" transform="rotate(30 12 60)"/>
+      <ellipse cx="-12" cy="85" rx="8" ry="16" transform="rotate(-30 -12 85)"/>
+      <ellipse cx="12" cy="85" rx="8" ry="16" transform="rotate(30 12 85)"/>
+    </g>
+  </g>
+
+  <!-- Sun/hands in center -->
+  <g transform="translate(256, 280)">
+    <!-- Sun -->
+    <circle cx="0" cy="-30" r="40" fill="#f0c040"/>
+    <!-- Sun rays -->
+    <g stroke="#f0c040" stroke-width="4" stroke-linecap="round">
+      <line x1="0" y1="-80" x2="0" y2="-72"/>
+      <line x1="-35" y1="-72" x2="-30" y2="-65"/>
+      <line x1="35" y1="-72" x2="30" y2="-65"/>
+      <line x1="-55" y1="-50" x2="-48" y2="-46"/>
+      <line x1="55" y1="-50" x2="48" y2="-46"/>
+    </g>
+    <!-- Cupped hands (simplified) -->
+    <path d="M -45,20 Q -50,40 -30,55 Q -15,65 0,65 Q 15,65 30,55 Q 50,40 45,20 Q 30,35 0,35 Q -30,35 -45,20 Z"
+          fill="#e8c896" stroke="#c4a070" stroke-width="2"/>
+  </g>
+
+  <!-- Text "KKG" -->
+  <text x="256" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#d4a017" letter-spacing="4">KKG</text>
+
+  <!-- "SAAJ" below -->
+  <text x="256" y="460" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#ffffff" letter-spacing="6">SAAJ</text>
+</svg>
